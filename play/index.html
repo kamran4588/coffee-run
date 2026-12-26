@@ -7,5 +7,14 @@
   <script type="module" crossorigin src="./assets/index-Oh2hem0G.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-CcAyLKXi.css">
 </head>
-<body><canvas id="c" tabindex="-1"></canvas><div id="ui"><p style="position:fixed;inset:0;display:grid;place-content:center;margin:0;font:700 22px/1.4 system-ui,sans-serif;color:#2e4a66;text-align:center">Clocking in…<br><span style="font-size:16px;font-weight:500">The office is loading. This can take a few seconds the first time.</span></p></div></body>
+<body><canvas id="c" tabindex="-1"></canvas><div id="ui"><p style="position:fixed;inset:0;display:grid;place-content:center;margin:0;font:700 22px/1.4 system-ui,sans-serif;color:#2e4a66;text-align:center">Clocking in…<br><span style="font-size:16px;font-weight:500">The office is loading. This can take a few seconds the first time.</span></p></div><script>
+// Counts visits on the live site only, without cookies.
+if (location.hostname === 'kamran4588.github.io') {
+  window.goatcounter = { path: '/game', title: 'Games opened' };
+  const s = document.createElement('script');
+  s.async = true; s.dataset.goatcounter = 'https://coffee-run.goatcounter.com/count'; s.src = 'https://gc.zgo.at/count.js';
+  document.head.append(s);
+}
+</script>
+</body>
 </html>

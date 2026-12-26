@@ -264,6 +264,15 @@
 </section>
 </main>
 
-<footer><p>Coffee Run runs on Three.js and the Rapier physics engine. Lettering is Lilita One and Figtree.</p></footer>
+<footer><p>Coffee Run runs on Three.js and the Rapier physics engine. Lettering is Lilita One and Figtree. Visits are counted with GoatCounter, without cookies.</p></footer>
+<script>
+// Counts visits on the live site only, without cookies.
+if (location.hostname === 'kamran4588.github.io') {
+  window.goatcounter = { path: '/website', title: 'Website visits' };
+  const s = document.createElement('script');
+  s.async = true; s.dataset.goatcounter = 'https://coffee-run.goatcounter.com/count'; s.src = 'https://gc.zgo.at/count.js';
+  document.head.append(s);
+}
+</script>
 </body>
 </html>
