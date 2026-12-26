@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coffee Run</title>
+<meta name="claude:search" content="Website for Coffee Run, a 3D stealth game played in the browser. A designer sneaks out of a skyscraper studio to buy coffee and lunch, then gets back unseen. The page shows every floor and its tasks, the controls, the four playable designers, the coworkers to avoid, how runs are graded, a trailer and a teaser video and a button that starts the game. Sunny illustrated look with cream cards and thick ink outlines. Also: game landing page, how to play guide.">
+<meta name="description" content="A 3D stealth game about getting coffee. Five floors, one lunch break, do not get caught. Play free in your browser.">
+<meta property="og:title" content="Coffee Run">
+<meta property="og:description" content="Five floors. One lunch break. Do not get caught. A 3D stealth game you play in the browser.">
+<meta property="og:image" content="images/way-back.jpg">
+<meta name="theme-color" content="#fbf1d9">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 52'><path d='M5 12h30l-4 38H9z' fill='%23fff8e6' stroke='%232e4a66' stroke-width='3'/><path d='M3 6h34v6H3z' fill='%23e8705a' stroke='%232e4a66' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a href="#start" aria-label="Coffee Run, top of page"><img src="images/logo.png" alt="Coffee Run" width="1000" height="600"></a>
+  <nav aria-label="Sections">
+    <a href="#floors">The floors</a>
+    <a href="#how">How to play</a>
+    <a href="#designers">Designers</a>
+    <a href="#coworkers">Coworkers</a>
+    <a href="#trailer">Trailer</a>
+  </nav>
+  <a class="button" href="play/index.html">Play</a>
+</header>
+
+<main>
+<section class="hero" id="start">
+  <div>
+    <h1><img src="images/logo.png" alt="Coffee Run" width="1000" height="600"></h1>
+    <div class="card">
+      <p>You are a designer on the fifth floor. Your deck is due, your director is hovering, and you want a coffee. Sneak out, buy lunch, and get back to your desk before anyone notices.</p>
+      <a class="button" href="play/index.html"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M1 1l16 9L1 19z"/></svg>Play now</a>
+      <small>Free, in your browser. Plays on computers and phones.</small>
+      <p class="touch-note">On a phone, turn it sideways for the best view.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="floors">
+  <div class="intro">
+    <h2>Eighteen minutes, there and back</h2>
+    <p>The whole round trip runs on one clock. Every floor between you and the street has its own job to finish before the next door opens, and people who would love to talk to you about the deck.</p>
+  </div>
+
+  <ol class="tower">
+    <li class="floor">
+      <span class="plate">5</span>
+      <img src="images/floor-5.jpg" alt="Pixel creeps past one side of a bookshelf while the creative director stands on the other" width="1440" height="810">
+      <div>
+        <h3>Design studio</h3>
+        <ol>
+          <li>Finish the client logo and start a fake render, so your screen looks busy.</li>
+          <li>Slip away from your desk while the director looks elsewhere.</li>
+          <li>Borrow the access badge from the director’s glass office.</li>
+          <li>Badge out through the stairwell.</li>
+        </ol>
+        <dl class="facts"><dt>Mini-game</dt><dd>Drag the logo pieces onto their guides</dd><dt>On patrol</dt><dd>Creative director, project manager, intern</dd></dl>
+      </div>
+    </li>
+    <li class="floor">
+      <span class="plate">4</span>
+      <img src="images/floor-4.jpg" alt="Pixel tiptoes through a sliding door in a teal wall" width="1440" height="810">
+      <div>
+        <h3>UX lab</h3>
+        <ol>
+          <li>Collect three research notes from around the lab.</li>
+          <li>Solve the wireframe lock on the smart door. The notes are the clues.</li>
+          <li>Cross the archive to the stairs.</li>
+        </ol>
+        <dl class="facts"><dt>Mini-game</dt><dd>Put the page sections in the right order</dd><dt>On patrol</dt><dd>Project manager, HR, intern</dd></dl>
+      </div>
+    </li>
+    <li class="floor">
+      <span class="plate">3</span>
+      <img src="images/floor-3.jpg" alt="Pixel celebrates behind a mannequin in the same yellow hoodie, seated at a desk" width="1440" height="810">
+      <div>
+        <h3>Product workshop</h3>
+        <ol>
+          <li>Find a foam head, a jacket torso and a pair of arms.</li>
+          <li>Assemble Placeholder Pete, a decoy designer.</li>
+          <li>Seat Pete at the empty workstation. The office relaxes a little.</li>
+          <li>Jam a 3D printer to lure the workshop lead away from the exit.</li>
+        </ol>
+        <dl class="facts"><dt>Mini-game</dt><dd>Stop the marker in the green zone, three times</dd><dt>On patrol</dt><dd>Project manager, HR, and the workshop lead at the door</dd></dl>
+      </div>
+    </li>
+    <li class="floor">
+      <span class="plate">2</span>
+      <img src="images/floor-2.jpg" alt="Paper bursts out of the pass printer around Pixel" width="1440" height="810">
+      <div>
+        <h3>Print and communication</h3>
+        <ol>
+          <li>Match the official brand colour at the ink console.</li>
+          <li>Print a forged gate pass. The printer is very loud.</li>
+          <li>Hide until it finishes, then come back for the pass.</li>
+        </ol>
+        <dl class="facts"><dt>Mini-game</dt><dd>Mix cyan, magenta and yellow to a 90% match</dd><dt>On patrol</dt><dd>HR, project manager, client</dd></dl>
+      </div>
+    </li>
+    <li class="floor">
+      <span class="plate">1</span>
+      <img src="images/floor-1.jpg" alt="Pixel strolls through the turnstile past a thoughtful security guard" width="1440" height="810">
+      <div>
+        <h3>Motion studio and lobby</h3>
+        <ol>
+          <li>Time your way past the sweeping security cameras.</li>
+          <li>Swipe your forged pass at the turnstile.</li>
+          <li>Walk out of the front door like you own the place.</li>
+        </ol>
+        <dl class="facts"><dt>Watch for</dt><dd>Four cameras. Stay in the light too long and security comes running</dd><dt>On patrol</dt><dd>Security, creative director, project manager</dd></dl>
+      </div>
+    </li>
+    <li class="floor">
+      <span class="plate word">Street</span>
+      <img src="images/street.jpg" alt="Pixel crosses the road with a coffee and a lunch bag in front of Cafe Croissant" width="1440" height="810">
+      <div>
+        <h3>The city</h3>
+        <ol>
+          <li>Cross when the light is green. The cars are quick.</li>
+          <li>Pour the perfect coffee at Cafe Croissant.</li>
+          <li>Choose lunch from the Bun Voyage cart.</li>
+          <li>Carry both back to the tower.</li>
+        </ol>
+        <dl class="facts"><dt>Mini-game</dt><dd>Hold to pour, and let go inside the band</dd><dt>On patrol</dt><dd>Even out here: a project manager, a client and a guard</dd></dl>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="band sneak" id="how">
+  <div class="intro">
+    <h2>How not to get caught</h2>
+    <p>Everyone sees along a coloured cone on the floor. Step into it and suspicion builds. If it fills, they chase you. Three warnings, or a missed deadline, ends the run.</p>
+  </div>
+  <div class="rules">
+    <div><h3>Stay low</h3><p>Crouching halves how fast people notice you, and lets you duck out of sight behind desks and low walls.</p></div>
+    <div><h3>Look busy</h3><p>Open your laptop and you barely register as you walk. It holds nine seconds of charge, then needs a rest.</p></div>
+    <div><h3>Hide in the plants</h3><p>Big planters and lockers hide you. You can also stand at a whiteboard and pretend to work.</p></div>
+    <div><h3>Make a noise elsewhere</h3><p>Throw a paper ball and anyone within nine metres goes to look. You carry three on each floor.</p></div>
+    <div><h3>Run only when you must</h3><p>You can outrun everyone in the building, but people five metres away will hear your footsteps.</p></div>
+    <div><h3>Answer your messages</h3><p>They arrive while you sneak. Reply, delay or delegate. Ignore them and the whole office gets more suspicious.</p></div>
+  </div>
+  <div class="keys">
+    <h3>On a computer</h3>
+    <div><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><span>Move. The mouse looks around</span></div>
+    <div><span><kbd>E</kbd></span><span>Use, hide, or pretend to work</span></div>
+    <div><span><kbd>C</kbd></span><span>Crouch, on or off</span></div>
+    <div><span><kbd>F</kbd></span><span>Open your laptop and look busy</span></div>
+    <div><span><kbd>Shift</kbd></span><span>Sprint</span></div>
+    <div><span><kbd>Q</kbd></span><span>Throw a distraction where you are looking</span></div>
+    <div><span><kbd>Space</kbd></span><span>Jump, or vault over desks and low walls</span></div>
+    <div><span><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></span><span>Answer, delay or delegate a message</span></div>
+    <div><span><kbd>R</kbd></span><span>Restart the current floor</span></div>
+    <div><span><kbd>Esc</kbd></span><span>Pause, settings and quit</span></div>
+  </div>
+  <div class="keys thumbs">
+    <h3>On a phone or tablet</h3>
+    <div><b>Left side</b><span>Drag to move. A gentle push walks slowly</span></div>
+    <div><b>Right side</b><span>Drag to look around</span></div>
+    <div><b>Use</b><span>Use, hide, or pretend to work. It turns red when something is close</span></div>
+    <div><b>Run</b><span>Sprint until you let go of the stick</span></div>
+    <div><b>Crouch, Jump</b><span>Stay low, or vault over desks and low walls</span></div>
+    <div><b>Laptop, Throw</b><span>Look busy, or toss a distraction where you are looking</span></div>
+    <div><b>Messages</b><span>Tap Answer, Delay or Delegate</span></div>
+    <div><b>Pause</b><span>Restart the floor, settings and quit</span></div>
+  </div>
+</section>
+
+<section class="band" id="designers">
+  <div class="intro">
+    <h2>Pick your designer</h2>
+    <p>Four people are thinking about lunch. Each one sneaks differently, so choose the skill that suits you.</p>
+  </div>
+  <div class="cast">
+    <div><img src="images/pixel.jpg" alt="Pixel, with blue hair, round glasses and a yellow hoodie" width="640" height="800"><h3>Pixel</h3><b>UI/UX designer</b><p>Sees every coworker’s patrol route drawn on the floor. The best choice for a first run.</p></div>
+    <div><img src="images/forma.jpg" alt="Forma, with curly brown hair, yellow glasses and a navy apron" width="640" height="800"><h3>Forma</h3><b>Product designer</b><p>Throws buzzing gadgets that lure people from further away and keep them busy longer. Carries five.</p></div>
+    <div><img src="images/kern.jpg" alt="Kern, with orange hair, a red beret and a striped shirt" width="640" height="800"><h3>Kern</h3><b>Communication designer</b><p>Talks their way out of being caught, once on every floor.</p></div>
+    <div><img src="images/tween.jpg" alt="Tween, with dark purple hair, headphones and a coral jumper" width="640" height="800"><h3>Tween</h3><b>Motion designer</b><p>Moves 15% faster and makes half the noise.</p></div>
+  </div>
+</section>
+
+<section class="band watch" id="coworkers">
+  <div class="intro">
+    <h2>Who is looking for you</h2>
+    <p>The longer the bar, the further they can see you. The red-scarfed one and the one in uniform are also the quickest to grow suspicious.</p>
+  </div>
+  <ul class="crew">
+    <li><img src="images/guard.jpg" alt="" width="320" height="320"><h3>Security</h3><span class="sight" style="width:100%">9 metres</span></li>
+    <li><img src="images/director.jpg" alt="" width="320" height="320"><h3>Creative director</h3><span class="sight" style="width:94.4%">8.5 metres</span></li>
+    <li><img src="images/hr.jpg" alt="" width="320" height="320"><h3>HR</h3><span class="sight" style="width:88.9%">8 metres</span></li>
+    <li><img src="images/pm.jpg" alt="" width="320" height="320"><h3>Project manager</h3><span class="sight" style="width:83.3%">7.5 metres</span></li>
+    <li><img src="images/maker.jpg" alt="" width="320" height="320"><h3>Workshop lead</h3><span class="sight" style="width:83.3%">7.5 metres</span></li>
+    <li><img src="images/client.jpg" alt="" width="320" height="320"><h3>Client</h3><span class="sight" style="width:72.2%">6.5 metres</span></li>
+    <li><img src="images/intern.jpg" alt="" width="320" height="320"><h3>Intern</h3><span class="sight" style="width:61.1%">5.5 metres</span></li>
+  </ul>
+</section>
+
+<section class="band" id="home">
+  <div class="home">
+    <img src="images/way-back.jpg" alt="Pixel runs through the print floor with a coffee while five coworkers chase" width="1440" height="810">
+    <div>
+      <h2>Now get it back upstairs</h2>
+      <p>Patrols are faster on the way up, there is an extra person on every floor, and people notice you sooner when you are carrying lunch. The coffee is also very easy to spill.</p>
+      <ul class="spill" aria-label="How much coffee you lose">
+        <li>Each second of sprinting<i style="--w:6.5">2.6%</i></li>
+        <li>A jump<i style="--w:12.5">5%</i></li>
+        <li>Vaulting a desk<i style="--w:17.5">7%</i></li>
+        <li>Getting caught<i style="--w:45">18%</i></li>
+        <li>Being hit by a car<i style="--w:75">30%</i></li>
+      </ul>
+      <p>Feeling brave? The lobby elevator skips straight to Floor 4, if you can survive the small talk. Get an answer wrong and you are walked out on Floor 2 with a warning.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band grades">
+  <div class="intro">
+    <h2>Your performance review</h2>
+    <p>Reach your desk and you get a grade. It counts how long you took, how much coffee is left in the cup, and how often you were spotted, caught or had to retry.</p>
+  </div>
+  <ul class="ranks">
+    <li><b>S</b><h3>Ghost in the grid</h3><p>Nobody saw a thing. The intern thinks you never left.</p></li>
+    <li><b>A</b><h3>Employee of the month</h3><p>Somehow you are also praised for your focus.</p></li>
+    <li><b>B</b><h3>Plausibly at work</h3><p>A few raised eyebrows. Nothing in writing.</p></li>
+    <li><b>C</b><h3>Lukewarm escape</h3><p>Lunch was had. Questions were asked.</p></li>
+    <li><b>D</b><h3>Technically lunch</h3><p>HR has opened a document with your name on it.</p></li>
+  </ul>
+</section>
+
+<section class="band teaser" id="trailer">
+  <div class="intro">
+    <h2>One designer disappears</h2>
+    <p>The full trailer, just under two minutes. Put your headphones on.</p>
+  </div>
+  <video controls preload="none" playsinline poster="images/trailer-poster.jpg" width="1280" height="720"><source src="video/trailer.mp4" type="video/mp4">Your browser cannot play this video.</video>
+  <div class="short">
+    <div><h3>Short on time?</h3><p>The teaser tells it in 32 seconds, in the dark.</p></div>
+    <video controls preload="none" playsinline poster="images/teaser-poster.jpg" width="1280" height="720"><source src="video/teaser.mp4" type="video/mp4">Your browser cannot play this video.</video>
+  </div>
+</section>
+
+<section class="band">
+  <div class="ready">
+    <div>
+      <h2>Lunch started ten minutes ago</h2>
+      <p>The first time, the game takes a few seconds to load. Click once on the page if you do not hear any sound.</p>
+      <a class="button" href="play/index.html"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M1 1l16 9L1 19z"/></svg>Play now</a>
+    </div>
+    <div>
+      <h3>Before you play</h3>
+      <ul>
+        <li>Use a recent version of Chrome, Edge, Firefox or Safari. A computer gives you the best graphics.</li>
+        <li>On a phone, the game starts on light graphics. Newer phones can go higher in Settings.</li>
+        <li>The graphics are heavy. If it feels slow, <a href="play/index.html?quality=low">start on low quality</a>, or change it in Settings.</li>
+        <li>A blank screen usually means the device is short of memory. Close other tabs and apps, then reload.</li>
+        <li>Settings also has three difficulty levels, colour-blind-safe cones and look sensitivity.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><p>Coffee Run runs on Three.js and the Rapier physics engine. Lettering is Lilita One and Figtree.</p></footer>
+</body>
+</html>
