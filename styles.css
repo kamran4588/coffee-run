@@ -121,3 +121,14 @@ footer p { max-width: 1240px; margin-inline: auto; }
 @media (hover: none) and (pointer: coarse) { .touch-note { display: block; font-weight: 700; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button { transition: none; } }
 @media (max-width: 640px) { .short { grid-template-columns: minmax(0, 1fr); } .thumbs div { display: grid; grid-template-columns: 116px minmax(0, 1fr); } }
+
+/* Maker's links */
+.follow { display: flex; flex-wrap: wrap; gap: 18px 32px; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+.follow h2 { font-size: clamp(26px, 3vw, 36px); }
+.social { display: flex; flex-wrap: wrap; gap: 14px; }
+.social a { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 9px 18px 9px 11px; font: 400 20px/1 var(--display); color: var(--ink); text-decoration: none; background: var(--cream); border: 3px solid #14263a; border-radius: 16px; box-shadow: 0 5px 0 #14263a; transition: transform .15s; }
+.social svg { width: 32px; height: 32px; }
+.social .li svg { color: #2f6f9f; } .social .ig svg { color: #cc4a72; }
+.social a:hover, .social a:focus-visible { background: var(--mint); transform: translateY(-3px) rotate(-1.5deg); }
+.social a:active { transform: translateY(3px); box-shadow: 0 2px 0 #14263a; }
+@media (prefers-reduced-motion: reduce) { .social a { transition: none; } }
